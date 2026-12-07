@@ -54,9 +54,14 @@ const PRODUCTS = [
     released:"2026-10-31", older:[{ version:"2.1", released:"2026-10-05" }],
     tag:"All-pass phase tool",
     text:"Rotates phase with first- or second-order all-pass filters without touching the magnitude. Align kicks, layers and multi-mic recordings, and watch the result on a beat-locked waveform." },
-  { id:"rx92", file:"RX92", name:"RX92", version:"2.3", group:"plugins",
+  { id:"rx92", file:"RX92", name:"RX92", version:"2.4", group:"plugins",
     tall:true,  // narrow, very tall UI: its page shows the full-resolution screenshot whole instead of a 16:10 box
-    released:"2026-10-31", older:[{ version:"2.2", released:"2026-10-16" }],
+    released:"2026-12-07", older:[{ version:"2.3", released:"2026-10-31" }, { version:"2.2", released:"2026-10-16" }],
+    changes:{
+      en:["New — KILL DEPTH (Options menu): choose how deep the EQ kill goes, for both the knob end and the KILL buttons. CLASSIC (as before) · DEEP · DEEPER · MAX: up to 48 dB/oct on LOW/HIGH and −120 dB on MID."],
+      it:["Novità — KILL DEPTH (menu Opzioni): scegli quanto a fondo taglia l'EQ, sia a fine corsa della manopola sia coi tasti KILL. CLASSIC (come prima) · DEEP · DEEPER · MAX: fino a 48 dB/ott su LOW/HIGH e −120 dB sul MID."],
+      nl:["Nieuw — KILL DEPTH (Options-menu): kies hoe diep de EQ-kill gaat, zowel aan het eind van de knop als met de KILL-knoppen. CLASSIC (zoals voorheen) · DEEP · DEEPER · MAX: tot 48 dB/oct op LOW/HIGH en −120 dB op MID."],
+      fr:["Nouveau — KILL DEPTH (menu Options) : choisissez la profondeur du kill de l'EQ, en fin de course du bouton comme avec les touches KILL. CLASSIC (comme avant) · DEEP · DEEPER · MAX : jusqu'à 48 dB/oct sur LOW/HIGH et −120 dB sur MID."] },
     tag:"DJ channel strip",
     text:"A channel strip modelled on the famous club mixer, built for live sets: 3-band EQ with kill, two series filters with a tempo-synced LFO and three effect slots inspired by the most-used DJ mixers. Zero latency, every parameter mappable to your MIDI controller." },
   { id:"morphcontrolxl", file:"MorphControl-XL", name:"MorphControl XL", version:"1.2", group:"tools",

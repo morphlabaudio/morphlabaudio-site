@@ -38,8 +38,14 @@ const PRODUCTS = [
     released:"2026-10-30", older:[{ version:"2.7", released:"2026-10-15" }],
     tag:"Multiband transient saturator",
     text:"Brings the transient forward, in your face, without degrading the signal. Each band reacts only to its own hits while the sustain stays clean. Five saturation types including Transformer, per-band power and solo on the spectrum." },
-  { id:"morphlator", file:"MorPhlator", name:"MorPhlator", version:"2.3", group:"plugins",
-    released:"2026-10-31", older:[{ version:"2.2", released:"2026-10-05" }],
+  { id:"morphlator", file:"MorPhlator", name:"MorPhlator", version:"2.4", group:"plugins",
+    released:"2026-12-15", older:[{ version:"2.3", released:"2026-10-31" }, { version:"2.2", released:"2026-10-05" }],
+    changes:{
+      en:["New: minimum or linear phase for BAND SPLIT. Right-click the gear inside the BAND SPLIT button to choose. Linear Phase keeps the phase of the bands intact and the low end tighter, with 5 ms of latency (reported to the DAW). Minimum Phase, the default, sounds exactly like version 2.3 and has zero latency."],
+      it:["Novità: fase minima o lineare per BAND SPLIT. Si sceglie col tasto destro sull’ingranaggio dentro il pulsante BAND SPLIT. Linear Phase non tocca la fase delle bande e tiene il basso più compatto, con 5 ms di latenza (comunicata alla DAW). Minimum Phase, quella di default, suona esattamente come la versione 2.3 e non ha latenza."],
+      nl:["Nieuw: minimum- of lineaire fase voor BAND SPLIT. Kies met een rechtermuisklik op het tandwiel in de knop BAND SPLIT. Linear Phase laat de fase van de banden intact en houdt het laag strakker, met 5 ms latentie (doorgegeven aan de DAW). Minimum Phase, de standaard, klinkt precies als versie 2.3 en heeft geen latentie."],
+      fr:["Nouveau : phase minimale ou linéaire pour BAND SPLIT. Clic droit sur l’engrenage dans le bouton BAND SPLIT pour choisir. Linear Phase préserve la phase des bandes et garde le bas plus serré, avec 5 ms de latence (signalée au DAW). Minimum Phase, le réglage par défaut, sonne exactement comme la version 2.3 et n’a aucune latence."]
+    },
     tag:"Multiband harmonic exciter",
     text:"Adds weight and perceived loudness by reshaping the waveform, not by compressing it. Optional three-band split keeps the low end tight, and Gain Match gives you an honest A/B at equal loudness." },
   { id:"morphalign", file:"MorPhalign", name:"MorPhalign", version:"3.3", group:"plugins",
